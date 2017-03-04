@@ -4,7 +4,7 @@
 
 ## Objective
  To develop a sensor suite of pressure, temperature, and flow rate of air for polymer electrolyte membrane fuel cell experimentation.
-
+___
 # Product Specifications
 ## Design Metrics
 ### Basic needs:
@@ -20,6 +20,8 @@ The sensor suite has only three basic requirements
 Not only do measurements have to be taken, but there must be a theoretical analysis completed for each metric in order to compare with the experimental data.
 ### Additional needs:
 Design and instrumentation recommendations for the fuel cell testing system is encouraged.  Background research on PEM fuel cells and other sensor suites could give some ideas as to what we may want to include.  In addition to this, a 3D printed structure to house the experimental apparatus around the fuel cell would be awesome.
+
+MATLAB and Simulink connection between measuring devices and computer for constant flow of data is desired.
 ### Technical specifications
 * Anode Channel:
 
